@@ -13,7 +13,7 @@ import shutil
 from datetime import datetime
 from telebot import types
 
-BOT_TOKEN = os.environ.get('BOT_TOKEN', '8655986661:AAFWXL1eMW98ec0MEJ_sWMyVKAqRxIRUwTA')
+BOT_TOKEN = os.environ.get('8954335001:AAE6xEadN4-ZbBbsx4aUZzDYhBe07304ZtI')
 DEVELOPER_ID = int(os.environ.get('DEVELOPER_ID', '8559710489'))
 
 bot = telebot.TeleBot(BOT_TOKEN, parse_mode='HTML')
